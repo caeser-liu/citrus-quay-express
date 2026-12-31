@@ -1,0 +1,85 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS R01 route, length, marks
+PASS R02 slope midpoint and endpoints
+PASS R02 delivery offsets
+PASS R02 unassisted rolling
+PASS R03 takeoff apex
+PASS R03 held jump cannot repeat
+PASS R03 release and press
+PASS R03 scheduled sample step 40
+PASS R03 buffered landing
+PASS R04 down wins simultaneous input
+PASS R04 slide threshold
+PASS R04 long slide drag
+PASS R04 return to roll
+PASS R04 crate boundary is open
+PASS R04 crate overlap
+PASS R04 exact crate top
+PASS R04 one pixel below top
+PASS R04 sorter at third step
+PASS R04 sorter fourth step clears
+PASS R05 gap grace
+PASS R05 last legal takeoff
+PASS R05 fifth gap step
+PASS R05 recovery hold
+PASS R05 safe restart includes lost time
+PASS R06 low stamp contact
+PASS R06 stamp exact minimum and once
+PASS R06 skipped stamp breaks streak
+PASS R06 third stamp awards boost
+PASS R06 boost next tick
+PASS R06 full duration
+PASS R06 returns to base speed
+PASS R06 crash resets combo
+PASS R07 arrival on final tick wins
+PASS R07 one pixel short
+PASS R07 terminal snapshot immutable
+SECTOR 1 { "ticks": 1112, "x": 11520, "stamps": 7, "misses": 0, "status": 1, "splits": [1112], "practice": true }
+PASS R07 practice sector 1
+SECTOR 2 { "ticks": 1112, "x": 23040, "stamps": 8, "misses": 0, "status": 1, "splits": [1112], "practice": true }
+PASS R07 practice sector 2
+SECTOR 3 { "ticks": 1092, "x": 34560, "stamps": 9, "misses": 0, "status": 1, "splits": [1092], "practice": true }
+PASS R07 practice sector 3
+PASS R07 untimed practice
+PASS R08 fixed input tape
+PASS R08 refuse 1x0
+PASS R08 refuse 4x2
+PASS R08 refuse 1x-2
+PASS R08 refuse 1x4501
+PASS R08 refuse 0x6,9x2
+PASS R08 refuse bad
+ROUTE 0 { "ticks": 3296, "x": 34560, "stamps": 24, "misses": 0, "status": 1, "splits": [1112, 2204, 3296], "practice": false } 金章
+PASS R07 delivery route 0
+PASS R07 medal 0
+PASS R08 replay 0
+PASS R08 demonstration and splits
+ROUTE 1 { "ticks": 3336, "x": 34560, "stamps": 21, "misses": 0, "status": 1, "splits": [1132, 2244, 3336], "practice": false } 银章
+PASS R07 delivery route 1
+PASS R07 medal 1
+PASS R08 replay 1
+ROUTE 2 { "ticks": 3378, "x": 34560, "stamps": 24, "misses": 1, "status": 1, "splits": [1194, 2286, 3378], "practice": false } 银章
+PASS R07 delivery route 2
+PASS R07 medal 2
+PASS R08 replay 2
+IDLE { "ticks": 4500, "x": 1255, "stamps": 0, "misses": 54, "status": 2, "splits": [], "practice": false }
+PASS R07 idle cannot win
+PASS R01 assets and demonstration
+PASS R01 menu to guide
+PASS R01 handbook return
+PASS R01 countdown excluded from play
+PASS R09 pause freezes race
+PASS R09 resumes in place
+PASS R09 focus loss
+PASS R09 clean restart
+PASS R10 sound and mute
+PASS R08 replay overrides external keys and cannot set best
+PASS R09 practice isolated from records
+PASS R09 save qualifying run
+PASS R08 last run
+PASS R09 local ghost
+PASS R09 hidden ghost remains synchronized
+PASS R09 late attempt retains best
+PASS R09 disk round trip
+PASS R09 unplayable score cannot claim record
+RESULT 75 pass / 0 fail
